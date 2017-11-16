@@ -17,4 +17,5 @@ If you're using AWS, you're already connecting via SSH, so this guide does not a
     * Your router has this port open (or is using port-forwarding to channel requests on this port to your desktop).  You can test SSH connections while on your local home network.  If you are unable to connect to your server, you may need to enable privileges on your router (admin page is typically 192.168.1.1, but you may need to look up for your particular router) with port forwarding (which forwards a request on a port to a specific IP address and port) or port triggering (which opens all requests on a specific port).  Because port 22 is a known commonly used port for creating admin-level connections, I highly recommend using another random port.
 * By default, openssh-server allows login with your admin username and password.  This provides two paths to continue:
 
-1. It's fine for now, so let's go ahead and log-in: `ssh DESKTOP_IP_ADDRESS`
+  1. It's fine for now, so let's go ahead and log-in: `ssh DESKTOP_IP_ADDRESS`
+  2. 
