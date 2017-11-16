@@ -60,21 +60,6 @@ As of Oct 2017, you will be given instructions to download two files (~1.5 GB). 
 
 Next, we will cover the software necessary for the MSAN program/base data science.
 
-## Data Science Software
-
-In total we will be setting up and utilizing the following packages, software, or libraries (based on MSAN requirements):
-
-* [Python 2.7 and 3.6](): Our Bread and Butter for Deep Learning
-* [R](): In our courses, utilized for statistics, regression and time series analysis
-* [PySpark, Spark, Hadoop](): Distributed computing stuff
-* Anaconda2 - Covered under the Python Installation Guide
-* Git
-* [PyTorch](): Deep Learning in Python
-* [XGBoost](xgboost.md): Gradient Boosted Trees, with or without GPU acceleration
-* Jeremy Howard's [FastAI Libraries](https://github.com/fastai/fastai)
-
-I primarily work in Jupyter Notebooks with Anaconda Environments.  For Machine Learning or Deep Learning, I utilize the env created by [Jeremy Howard](http://course.fast.ai/) for his classes.  On top of the fast.ai environment, we will install GPU-accelerated XGBoost and cuda80, cudnn for PyTorch.
-
 ## Good Computing Practices
 
 After you install Ubuntu, make sure that you stay current with updates.  With the command `sudo apt-get update`, you can update installed software without upgrading to newer versions (which may cause issues with dependencies).  If you do desire the newest software, `sudo apt-get upgrade` will perform this task while `sudo apt-get dist-upgrade` will attempt to deal with dependencies intelligently [source](https://askubuntu.com/questions/222348/what-does-sudo-apt-get-update-do). 
@@ -82,11 +67,3 @@ After you install Ubuntu, make sure that you stay current with updates.  With th
 Mac takes a far more heavy handed approach to updates.  However, you can keep things like Anaconda up-to-date with `conda update` or `conda update -n fastai` for a particular environment.  We use Homebrew to deal with packages in a Linux-like way, which is easily updated with `brew update` (for Homebrew itself) and `brew upgrade` (for the software installed by homebrew).
 
 Additionally, keep hardware drivers up-to-date, particularly your mainboard's BIOS and your router's firmware.  These can be found on the manufacturer's webpage (do not trust other sources unless you are using something like DD-WRT on your router).  Updates to my mainboard often lead to increased speed and stability while router updates are often crucial for security purposes.  
-
-## Useful Stuff
-
-* [How I use my home computer from my laptop with SSH and tmux]()
-* [SSH FTP for convenient file transfers]()
-* [Handy Terminal Commands]()
-* [Psst, they're spying on you, VPN stuff]()
-* [Useful Network Security Considerations]()
