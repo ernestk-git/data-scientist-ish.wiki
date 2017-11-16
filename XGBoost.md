@@ -1,7 +1,3 @@
-# Easy Installation with `pip install` (no GPU acceleration, any environment):
-
-pip install git+git://github.com/xgboost/foo.git@v123
-
 # Installing XGBoost on Ubuntu
 
 This guide provides instructions to install and compile XGBoost from its git repository and will follow two paths:
