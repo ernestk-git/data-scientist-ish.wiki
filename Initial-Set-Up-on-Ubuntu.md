@@ -41,12 +41,6 @@ Although CUDA supports the use of FP-16 operations, [PyTorch](https://github.com
 
 The LTS stands for Long Term Support, meaning that Canonical will continue to release updates for five years (Oct 2020).  It seems like many data scientists and tools are being developed on this particular breed of linux, but I've also had success with [Mint](https://linuxmint.com/).  However, this guide will assume that you're either on OS X or Ubuntu.  If you have no need for a GUI Desktop, feel free to install Ubuntu Server.
 
-## Useful Mac Apps
-
-* [Homebrew](https://brew.sh/): For Linux-like package management and installation
-* [iTerm2](https://www.iterm2.com/): For a much improved terminal experience
-* [Sublime](https://www.sublimetext.com/): For a better text editor that handles code and common data file formats
-
 ## Installing GPU Drivers and CUDA (Optional)
 
 ### Install the Graphics Driver:
