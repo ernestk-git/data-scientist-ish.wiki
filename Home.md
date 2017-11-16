@@ -10,7 +10,7 @@ This git contains lessons, best practices, projects, and other musings from my t
 
 [Initial Set-Up on an Ubuntu Box](./Initial-Set-Up-on-Ubuntu): Here you'll find descriptions and guides on setting up your own desktop box based on my own experiences.  I personally work on a MacBook (2017) with an SSH connection to my home PC for when I need the extra oomph.
 
-[Initial Set-Up on MacOS X](./Initial-Set-Up-on-MacOS-X)
+[Initial Set-Up on MacOS X](./Initial-Set-Up-on-MacOS-X):  I describe the initial software I installed on my MacBook to assist my workflow.
 
 [Initial Set-Up on Windows](https://www.ubuntu.com/download)
 
