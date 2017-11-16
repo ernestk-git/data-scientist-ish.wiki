@@ -4,4 +4,4 @@
   * [Mac](./initial-set-up-on-macos-x)
 
 * Data Science Software
-  * [XGBoost)(./xgboost)
+  * [XGBoost](./xgboost)
