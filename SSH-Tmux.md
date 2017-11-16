@@ -14,8 +14,25 @@ If you're using AWS, you're already connecting via SSH, so this guide does not a
 * Note, this IP address actually points to your router.  That means SSH requests will need to be sorted by your router to a particular computer on your home network.  Practically, we'll want to use a specific port that has rules set up to point to your desktop.  This means we'll assume that:
     * Your desktop has a static ip address on your home network (these tend to look like 192.168.1.XXX)
     * We'll be using a specific port to connect to your desktop (the default is 22, I recommend using something crazy, max is 65535)
-    * Your router has this port open (or is using port-forwarding to channel requests on this port to your desktop).  You can test SSH connections while on your local home network.  If you are unable to connect to your server, you may need to enable privileges on your router (admin page is typically 192.168.1.1, but you may need to look up for your particular router) with port forwarding (which forwards a request on a port to a specific IP address and port) or port triggering (which opens all requests on a specific port).  Because port 22 is a known commonly used port for creating admin-level connections, I highly recommend using another random port.
-* By default, openssh-server allows login with your admin username and password.  This provides two paths to continue:
+    * Your router has this port open (or is using port-forwarding to channel requests on this port to your desktop).  You can test SSH connections while on your local home network.  If you are unable to connect to your server, you may need to enable privileges on your router (admin page is typically 192.168.1.1, but you may need to look up for your particular router) with port forwarding (which forwards a request on a port to a specific IP address and port).  Because port 22 is a known commonly used port for creating admin-level connections, I highly recommend using another random port.
 
-  1. It's fine for now, so let's go ahead and log-in: `ssh DESKTOP_IP_ADDRESS`
-  2. 
+Initially, we will be able to SSH to the Desktop using the same username and password that you use to login to the desktop.  However, this is a very insecure method to connect so you will want to use a RSA Key instead. [This guide will take you through the steps of generating a new key.](https://help.ubuntu.com/community/SSH/OpenSSH/Keys)
+
+You can connect to your desktop with its ip address using the `ssh` command:
+`ssh username@ip_address`
+
+After you generate an RSA Key and get it copied over to your desktop, open sshd_config on your desktop in your favorite editor and make the following changes (make sure the lines are not commented out with a `#`):
+* Change the default port (pick a big number)
+* PubkeyAuthentication yes
+* PasswordAuthentication no
+
+Now, when you connect, you'll need to add your key to the Key Agent:
+* `ssh-add -K ~/.ssh/imarobitmac`
+* On Mac, you will need to run the above command each time after load up, or create a config file:
+  * `nano ~/.ssh/config`
+  *
+```Host *
+ AddKeysToAgent yes
+ UseKeychain yes
+ IdentityFile ~/.ssh/YOUR_KEY_NAME
+```
