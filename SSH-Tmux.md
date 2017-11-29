@@ -49,6 +49,14 @@ Host *
 
 Then run: `ssh-add -K ~/.ssh/imarobitmac`
 
+## Connecting to your Server
+
+Run: `ssh server_user_name@public_ip -p port_you_assigned`
+
+### For Jupyter Notebooks, we'll need to tunnel the notebook launched locally on your server into your client.
+
+Run: `ssh server_user_name@public_ip -p port_you_assigned -L 8888:127.0.0.1:8888
+
 ## Installing Tmux
 
 Tmux (and its alternatives) allow ssh sessions to persist past connection drops/broken pipes.  You may notice that eventually, your SSH connection will drop during inactivity.  This often causes on-going process on your server to cease executing.  With Tmux, your server will create and persist sessions independent of your connected state.  This is very useful when we're running programs/models that take some time to execute.
