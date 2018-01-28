@@ -54,7 +54,7 @@ To begin, we need to install the NVIDIA Graphics Driver.  Thankfully, a [team](h
 
 ### Install the CUDA Toolkit
 
-I'll be using CUDA 8.0 as PyTorch does not currently support 9.0.  Fortunately, NVIDIA maintains an [archive of previous CUDA builds](https://developer.nvidia.com/cuda-80-ga2-download-archive).  Simply select: `Linux` > `x86_64` > `Ubuntu` > `16.04` > `runfile`
+I'll be using CUDA 8.0 as PyTorch does not currently support 9.0(update, it does now!).  Fortunately, NVIDIA maintains an [archive of previous CUDA builds](https://developer.nvidia.com/cuda-toolkit-archive).  Simply select: `Linux` > `x86_64` > `Ubuntu` > `16.04` > `runfile`
 
 As of Oct 2017, you will be given instructions to download two files (~1.5 GB).  Simply follow the instructions in the terminal: `sudo sh FILENAME`
 
