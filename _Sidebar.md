@@ -4,6 +4,7 @@
   * [Mac](./initial-set-up-on-macos-x)
 
 * Data Science Software
+  * [Anaconda & Python](./Anaconda)
   * [XGBoost](./xgboost)
 
 * Useful Stuff
