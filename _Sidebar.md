@@ -9,3 +9,4 @@
 
 * Useful Stuff
   * [SSH + Tmux](./ssh-tmux)
+  * [More Remote Instance Tools](./remote-instance)
