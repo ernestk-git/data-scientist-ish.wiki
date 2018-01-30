@@ -12,7 +12,7 @@ SSH opens a connection to the terminal of a remote instance by creating a new li
 
 Tmux, in addition to other alternatives like screen, allows a user to create a persistent session and continuously connect and disconnect from it.  In this way, processes can be allowed to continuously operate (for a webserver, or repeating process).  Furthermore, tmux offers advanced windowing options allowing a user to manage concurrent session with multiple windows and tabs.
 
-### Creating a Session in Tmux (Cheatsheet)[https://tmuxcheatsheet.com/]
+### Creating a Session in Tmux [Cheatsheet](https://tmuxcheatsheet.com/)
 `tmux -CC` will create an unnamed default session.
 `tmux -CC a` will attach to the default unnamed session.
 `ctrl+d` will detach and deactivate an ongoing tmux session.
