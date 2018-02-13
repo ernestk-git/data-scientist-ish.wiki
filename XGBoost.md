@@ -9,7 +9,7 @@ This guide provides instructions to install and compile XGBoost from its git rep
 
 While there is a pip package to install XGBoost, it has not been updated since 2016.  As such, we will be grabbing the repository off of github and compiling it ourselves.
 
-1. First, we need to get cmake: `sudo apt install cmake`
+1. First, we need to get cmake: `sudo apt-get install cmake`
 2. We also need distutils: `sudo apt-get install python-distutils-extra`
 3. Next, grab the repository (be aware of where you are cloning this, I used my ~ or home directory): `git clone --recursive https://github.com/dmlc/xgboost`
 
