@@ -77,7 +77,7 @@ From that point on, you can just run: `ssh USER@PUB.LIC.IP.ADD -p PORT`
 
 ### For Jupyter Notebooks, we'll need to tunnel the notebook launched locally on your server into your client.
 
-Run: `ssh ssh USER@PUB.LIC.IP.ADD -p POR -L 8888:127.0.0.1:8888
+Run: `ssh ssh username@PUB.LIC.IP.ADD -p POR -L 8888:127.0.0.1:8888`
 
 *Additionally, you can tunnel different ports and start notebook servers on different ports (you may be juggling multiple servers):
 `jupyter notebook --port 88889`
