@@ -40,15 +40,18 @@ Okay, so your server is up and it's running openssh-server. It has a static ip a
 `ssh username@ip_address`
 
 2. Next, generate an RSA key either on your client or server. Either way, you have to transfer part of the pair:
-* From the client, you can (secure copy)[https://linuxize.com/post/how-to-use-scp-command-to-securely-transfer-files/] the public key to the server:
+  * From the client, you can (secure copy)[https://linuxize.com/post/how-to-use-scp-command-to-securely-transfer-files/] the public key to the server:
 `scp -P PORT LOCAL_FILE user@PUB.LIC.IP.ADD:/remote/directory`
 For example:
 `scp -P 2222 ~/.ssh/rsa_key.pub admin@123.456.78.90:/home/admin/.ssh/`
+  * Or, you can use email or a stick drive. Make sure to keep careful custody of these keys.
 
-* Or, you can use email or a stick drive. Make sure to keep careful custody of these keys.
+3. We need to (configure the sshd-server service)[https://help.ubuntu.com/lts/serverguide/openssh-server.html] to disable password log-in and enable key connections. We do this, via nano or your favorite text editor:
+`sudo nano /etc/ssh/sshd_config`
+Add or change: `PubkeyAuthentication yes` 
+Add or change: `PasswordAuthentication no`
 
 ## Connecting to your Server
-
 
 From the client, we have two options to connect to the server:
 1. Point the `ssh` command to the private key in the `.ssh/` directory:
