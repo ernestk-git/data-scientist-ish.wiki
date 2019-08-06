@@ -4,7 +4,7 @@ This process is largely the same for both Ubuntu and MacOS X.  Differences will 
 First, some nomenclature:
 * **Server**: Refers to the computer that you are connecting to. This computer will be the one hosting your notebooks and/or executing your code.
 * **Client**: Refers to the computer that you are connecting from. In my case, it's my Macbook.
-* **SSH**: Refers to a (secure shell)[https://en.wikipedia.org/wiki/Secure_Shell], a secure method to establish an encrypted connection between two computers. When used as a verb, this will usually mean to establish a connection via the `ssh` terminal command.
+* **SSH**: Refers to a [secure shell](https://en.wikipedia.org/wiki/Secure_Shell), a secure method to establish an encrypted connection between two computers. When used as a verb, this will usually mean to establish a connection via the `ssh` terminal command.
 * **Port Tunneling**: Here, I am only talking about local forwarding. Basically, this routes traffic from a server port to a client port. We will need this to access a remote notebook.
 * **Port Forwarding**: This is sometimes used interchangeably with the previous term, but here, this refers to the port forwarding service offered on most routers. Your home router is assigned a single ip address that your home network shares to access the wider internet. A port forward rule on your router will forward traffic from outside on a certain port, to the computer's port you designate inside the network.
 * **RSA Key-Pair**: A seemingly long set of random characters that represent a private-public key pair. When generated, this will create two files: `key` and `key.pub`. The public key will need to be added to your `.ssh/authorized_keys` file on your server. The private key will go on your client.
@@ -40,13 +40,13 @@ Okay, so your server is up and it's running openssh-server. It has a static ip a
 `ssh username@ip_address`
 
 2. Next, generate an RSA key either on your client or server. Either way, you have to transfer part of the pair:
-  * From the client, you can (secure copy)[https://linuxize.com/post/how-to-use-scp-command-to-securely-transfer-files/] the public key to the server:
+  * From the client, you can [secure copy](https://linuxize.com/post/how-to-use-scp-command-to-securely-transfer-files/) the public key to the server:
 `scp -P PORT LOCAL_FILE user@PUB.LIC.IP.ADD:/remote/directory`
 For example:
 `scp -P 2222 ~/.ssh/rsa_key.pub admin@123.456.78.90:/home/admin/.ssh/`
   * Or, you can use email or a stick drive. Make sure to keep careful custody of these keys.
 
-3. We need to (configure the sshd-server service)[https://help.ubuntu.com/lts/serverguide/openssh-server.html] to disable password log-in and enable key connections. We do this, via nano or your favorite text editor:
+3. We need to [configure the sshd-server service](https://help.ubuntu.com/lts/serverguide/openssh-server.html) to disable password log-in and enable key connections. We do this, via nano or your favorite text editor:
 `sudo nano /etc/ssh/sshd_config`
 Add or change: `PubkeyAuthentication yes` 
 Add or change: `PasswordAuthentication no`
