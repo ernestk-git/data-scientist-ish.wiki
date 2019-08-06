@@ -41,8 +41,11 @@ Okay, so your server is up and it's running openssh-server. It has a static ip a
 
 2. Next, generate an RSA key either on your client or server. Either way, you have to transfer part of the pair:
   * From the client, you can [secure copy](https://linuxize.com/post/how-to-use-scp-command-to-securely-transfer-files/) the public key to the server:
+
 `scp -P PORT LOCAL_FILE user@PUB.LIC.IP.ADD:/remote/directory`
+
 For example:
+
 `scp -P 2222 ~/.ssh/rsa_key.pub admin@123.456.78.90:/home/admin/.ssh/`
   * Or, you can use email or a stick drive. Make sure to keep careful custody of these keys.
 
