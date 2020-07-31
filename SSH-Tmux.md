@@ -56,6 +56,12 @@ For example:
 - Uncomment or add: `AuthorizedKeyFile    .ssh/authorized_keys`
 - Change the port to one of your choosing if you like
 
+4. Lastly, we need to authorize your public key by adding it to `~/.ssh/authorized_keys`. We can do that by cat'ing the public portion of your key pair to `authorized_keys`:
+* `cd ~/.ssh`
+* If `authorized_keys` does not exist: `touch authorized_keys`
+* cat ~/LOCATION_OF_YOUR_KEY.PUB >> authorized_keys`
+* Get permissions sorted out: `chmod ~/.ssh 700` and `chmod ~/.ssh/authorized_keys 600`
+
 ## Connecting to your Server
 
 From the client, we have two options to connect to the server:
