@@ -50,9 +50,11 @@ For example:
   * Or, you can use email or a stick drive. Make sure to keep careful custody of these keys.
 
 3. We need to [configure the sshd-server service](https://help.ubuntu.com/lts/serverguide/openssh-server.html) to disable password log-in and enable key connections. We do this, via nano or your favorite text editor:
-`sudo nano /etc/ssh/sshd_config`
-Add or change: `PubkeyAuthentication yes` 
-Add or change: `PasswordAuthentication no`
+* `sudo nano /etc/ssh/sshd_config`
+- Add or change: `PubkeyAuthentication yes` 
+- Add or change: `PasswordAuthentication no`
+- Uncomment or add: `AuthorizedKeyFile    .ssh/authorized_keys`
+- Change the port to one of your choosing if you like
 
 ## Connecting to your Server
 
