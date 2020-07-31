@@ -59,7 +59,7 @@ For example:
 4. Lastly, we need to authorize your public key by adding it to `~/.ssh/authorized_keys`. We can do that by cat'ing the public portion of your key pair to `authorized_keys`:
 * `cd ~/.ssh`
 * If `authorized_keys` does not exist: `touch authorized_keys`
-* cat ~/LOCATION_OF_YOUR_KEY.PUB >> authorized_keys`
+* Copy the contents of your public key: `cat ~/LOCATION_OF_YOUR_KEY.PUB >> authorized_keys`
 * Get permissions sorted out: `chmod ~/.ssh 700` and `chmod ~/.ssh/authorized_keys 600`
 
 ## Connecting to your Server
